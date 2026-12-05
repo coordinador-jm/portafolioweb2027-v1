@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Konexión Producciones by JM Producciones: renta de video, sonido, iluminación, techos, estructuras y carpas para eventos en toda Colombia desde 2002.">
+<link rel="icon" href="img/logo_red.webp">
+<title>Konexión Producciones · Portafolio 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap">
+<style>
+:root{--rojo:#C1272D;--rojo-osc:#9E1F24;--negro:#000;--gris:#141414;--txt-claro:#D4D4D4;--blanco:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Montserrat,Arial,sans-serif;color:var(--negro);background:var(--blanco);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.tag{font-size:14px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--rojo);margin:0 0 16px}
+.oscuro .tag{color:#FF5A5F}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(32px,5vw,56px);line-height:1.05}
+p{line-height:1.6}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex-shrink:0}
+.btn-blanco{background:#fff;color:var(--rojo)}
+.btn-rojo{background:var(--rojo);color:#fff}
+.btn-rojo:hover{background:var(--rojo-osc)}
+.btn-linea{border:2px solid currentColor;color:#fff}
+
+/* Barra superior */
+.barra{position:sticky;top:0;z-index:20;background:#000;color:#fff}
+.barra .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.marca{font-weight:800;letter-spacing:.06em;font-size:16px;text-decoration:none}
+.marca span{color:#FF5A5F}
+.nav{display:flex;gap:24px;font-size:14px;font-weight:600}
+.nav a{text-decoration:none;opacity:.85}
+.nav a:hover{opacity:1;color:#FF5A5F}
+.barra .btn{min-height:44px;padding:10px 18px;font-size:14px}
+
+/* Hero */
+.hero{background:var(--rojo);color:#fff;text-align:center;padding:72px 0 88px}
+.hero-top{display:flex;justify-content:space-between;font-size:13px;font-weight:700;letter-spacing:.18em;margin-bottom:56px}
+.hero img{width:clamp(200px,28vw,300px);margin:0 auto 48px}
+.hero .sup{font-size:clamp(18px,2.6vw,28px);font-weight:600;letter-spacing:.42em;margin:0 0 4px;padding-left:.42em}
+.hero h1{font-size:clamp(110px,22vw,240px);line-height:.9;font-weight:900;color:#000;letter-spacing:-.03em}
+.hero .lista{font-size:clamp(15px,1.8vw,20px);font-weight:500;margin:40px 0 32px}
+.hero .acciones{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* Nosotros */
+.nosotros{background:#000;color:#fff}
+.dos{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.dos > img{width:100%;height:100%;min-height:420px;object-fit:cover}
+.dos .texto{padding:72px 56px;display:flex;flex-direction:column;justify-content:center}
+.dos .texto p{font-size:18px;color:var(--txt-claro);margin:24px 0 0}
+.cifra{display:flex;align-items:baseline;gap:14px;margin-top:32px}
+.cifra b{font-size:64px;font-weight:900;color:#FF5A5F;line-height:1}
+.cifra span{font-size:16px;font-weight:600;color:var(--txt-claro)}
+
+/* Servicios */
+.servicios{background:#000;color:#fff;padding:96px 0;border-top:1px solid #222}
+.grid-serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px}
+.card{background:var(--gris);border-radius:8px;padding:32px 28px;display:flex;flex-direction:column;gap:14px;text-decoration:none;border-top:4px solid var(--rojo);transition:background .15s}
+.card:hover{background:#1f1f1f}
+.card svg{width:52px;height:52px}
+.card h3{font-size:22px}
+.card p{margin:0;font-size:15px;color:#BDBDBD}
+
+/* Bloques de servicio */
+.bloque{display:grid;grid-template-columns:1.15fr 1fr;align-items:stretch}
+.bloque.inv{grid-template-columns:1fr 1.15fr}
+.bloque.inv > img{order:2}
+.bloque > img{width:100%;height:100%;min-height:440px;max-height:620px;object-fit:cover}
+.bloque .texto{padding:64px 56px;display:flex;flex-direction:column;justify-content:center;border-left:8px solid var(--rojo)}
+.bloque.inv .texto{border-left:0;border-right:8px solid var(--rojo)}
+.bloque .texto p{font-size:18px;margin:20px 0 0;color:#333}
+.bloque.oscuro{background:#000;color:#fff}
+.bloque.oscuro .texto p{color:var(--txt-claro)}
+
+/* Eventos */
+.eventos{padding:96px 0;background:#fff}
+.eventos .dos{gap:56px;align-items:center}
+.eventos .dos > img{border-radius:8px;min-height:360px}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.chips span{border:2px solid #000;border-radius:999px;padding:10px 20px;font-weight:600;font-size:16px}
+
+/* CTA */
+.cta{position:relative;color:#fff;min-height:560px;display:flex;align-items:flex-end;overflow:hidden}
+.cta > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta .caja{position:relative;width:100%;background:rgba(0,0,0,.82);padding:56px 0}
+.cta p{font-size:18px;color:var(--txt-claro);max-width:640px;margin:16px 0 28px}
+
+/* Contacto */
+.contacto{background:var(--rojo);color:#fff;padding:96px 0}
+.contacto .dos{gap:56px;align-items:center}
+.contacto img.logo{width:220px}
+.personas{display:grid;gap:28px;margin:32px 0}
+.persona .nombre{font-size:18px;font-weight:600}
+.persona a.num{font-size:clamp(32px,4.5vw,46px);font-weight:800;text-decoration:none}
+.persona a.num:hover{text-decoration:underline}
+.contacto .acciones{display:flex;flex-wrap:wrap;gap:14px}
+.ig{display:flex;align-items:center;gap:14px;background:#000;border-radius:8px;padding:22px 24px;text-decoration:none;font-weight:700;font-size:clamp(15px,2vw,20px);word-break:break-all;margin-top:28px}
+.ig svg{width:34px;height:34px;flex-shrink:0}
+footer{background:#000;color:#BDBDBD;font-size:13px;padding:24px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* Botón flotante */
+.flotante{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--rojo);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.flotante svg{width:28px;height:28px}
+
+/* Responsive */
+@media (max-width:960px){
+  .nav{display:none}
+  .grid-serv{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dos,.bloque,.bloque.inv{grid-template-columns:1fr}
+  .bloque.inv > img{order:0}
+  .bloque .texto,.bloque.inv .texto{border:0;border-top:8px solid var(--rojo);padding:44px 24px}
+  .dos .texto{padding:48px 24px}
+  .dos > img,.bloque > img{min-height:280px;max-height:420px}
+  .eventos .dos,.contacto .dos{gap:32px}
+}
+@media (max-width:560px){
+  .grid-serv{grid-template-columns:1fr}
+  .hero{padding:48px 0 64px}
+  .hero-top{font-size:11px;margin-bottom:40px}
+  .servicios,.eventos,.contacto{padding:64px 0}
+  .barra .btn span{display:none}
+  .hero .acciones .btn,.contacto .acciones .btn{width:100%;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<header class="barra">
+  <div class="wrap">
+    <a class="marca" href="#inicio">KONEXIÓN <span>PRODUCCIONES</span></a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-rojo" href="https://wa.me/573104122253?text=Hola%20Konexi%C3%B3n%20Producciones%2C%20quiero%20cotizar%20un%20evento%20para%202027." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/><path d="M9 9.5c.3 2 2.5 4.3 4.6 4.8l1.2-1.2 2 .8"/></svg><span>WhatsApp</span></a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="hero-top"><span>DESDE 2002</span><span>TODA COLOMBIA</span></div>
+    <img src="img/logo_white.webp" alt="Konexión Producciones by JM Producciones">
+    <p class="sup">PORTAFOLIO</p>
+    <h1>2027</h1>
+    <p class="lista">Video · Sonido · Iluminación · Techos · Estructuras · Carpas</p>
+    <div class="acciones">
+      <a class="btn btn-blanco" href="https://wa.me/573104122253?text=Hola%20Konexi%C3%B3n%20Producciones%2C%20quiero%20cotizar%20un%20evento%20para%202027." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/><path d="M9 9.5c.3 2 2.5 4.3 4.6 4.8l1.2-1.2 2 .8"/></svg>Cotiza por WhatsApp</a>
+      <a class="btn btn-linea" href="#servicios">Ver servicios</a>
+    </div>
+  </div>
+</section>
+
+<section class="nosotros" id="nosotros">
+  <div class="dos">
+    <img src="img/ultra.webp" alt="Escenario de gran formato montado para un festival">
+    <div class="texto">
+      <p class="tag">Quiénes somos</p>
+      <h2>25 años detrás de los eventos masivos de Colombia</h2>
+      <p>Desde 2002 rentamos equipos de video, sonido, iluminación, techos, estructuras y carpas, con un equipo experto y servicios personalizados para hacer realidad tus ideas y superar tus expectativas.</p>
+      <div class="cifra"><b>2002</b><span>Operando en toda Colombia</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="servicios oscuro" id="servicios">
+  <div class="wrap">
+    <p class="tag">Servicios</p>
+    <h2>Todo lo que tu evento necesita, con un solo aliado</h2>
+    <div class="grid-serv">
+      <a class="card" href="#pantallas"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="8" width="44" height="28" rx="2"/><path d="M20 46h16M28 36v10"/><path d="M14 16h8M14 22h14"/></svg><h3>Pantallas LED</h3><p>Video y contenido en gran formato</p></a>
+      <a class="card" href="#sonido"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="4" width="28" height="48" rx="3"/><circle cx="28" cy="34" r="9"/><circle cx="28" cy="34" r="2"/><circle cx="28" cy="15" r="4"/></svg><h3>Sonido</h3><p>Sistemas para recinto y aire libre</p></a>
+      <a class="card" href="#iluminacion"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6h20l-4 14H22z"/><path d="M28 20v6"/><path d="M14 52l10-26h8l10 26"/></svg><h3>Iluminación</h3><p>Cabezas móviles y luminarias LED</p></a>
+      <a class="card" href="#estructuras"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 50h44M10 50V12h36v38"/><path d="M10 12l12 12-12 12 12 14M46 12L34 24l12 12-12 14"/></svg><h3>Techos y estructuras</h3><p>Tarimas y escenarios completos</p></a>
+      <a class="card" href="#carpas"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 46L28 10l24 36"/><path d="M14 46V31M42 46V31M28 10v36"/><path d="M2 46h52"/></svg><h3>Carpas</h3><p>Ferias y zonas de público cubiertas</p></a>
+      <a class="card" href="#equipo"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6v44M28 6v44M46 6v44"/><rect x="5" y="14" width="10" height="7" rx="1.5"/><rect x="23" y="32" width="10" height="7" rx="1.5"/><rect x="41" y="20" width="10" height="7" rx="1.5"/></svg><h3>Operación técnica</h3><p>Montaje, operación y desmontaje</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" id="pantallas">
+  <img src="img/uva_led.webp" alt="Escenario con pantallas LED en el festival UVA Free">
+  <div class="texto">
+    <p class="tag">01 · Video</p>
+    <h2>Pantallas LED que se roban la mirada</h2>
+    <p>Colores vibrantes y gran claridad para congresos, lanzamientos y conciertos. Tamaños y configuraciones que se adaptan a tu espacio.</p>
+  </div>
+</section>
+
+<section class="bloque inv oscuro" id="sonido">
+  <img src="img/liborina.webp" alt="Concierto en tarima con sistema de sonido Konexión">
+  <div class="texto">
+    <p class="tag">02 · Sonido</p>
+    <h2>Sonido que llega a todo tu público</h2>
+    <p>Sistemas profesionales para conciertos, festivales y eventos al aire libre, operados por técnicos en cada función.</p>
+  </div>
+</section>
+
+<section class="bloque oscuro" id="iluminacion">
+  <img src="img/uva_luz.webp" alt="Show con iluminación y pantallas LED ante el público">
+  <div class="texto">
+    <p class="tag">03 · Iluminación</p>
+    <h2>Luz que convierte un show en experiencia</h2>
+    <p>Cabezas móviles y luminarias LED de última generación para que cada momento de tu evento brille.</p>
+  </div>
+</section>
+
+<section class="bloque inv" id="estructuras">
+  <img src="img/estrella.webp" alt="Tarima con techo, estructura y torres de sonido al aire libre">
+  <div class="texto">
+    <p class="tag">04 · Techos y estructuras</p>
+    <h2>Escenarios completos, donde los necesites</h2>
+    <p>Techos, tarimas y estructuras para plazas, parques y recintos en toda Colombia. Desde la instalación hasta la ejecución.</p>
+  </div>
+</section>
+
+<section class="bloque oscuro" id="carpas">
+  <img src="img/carpa_gen.webp" alt="Carpa de gran formato con sillas para evento en plaza">
+  <div class="texto">
+    <p class="tag">05 · Carpas</p>
+    <h2>Espacios cubiertos listos para recibir a tu gente</h2>
+    <p>Carpas para ferias, mercados y zonas de público, con iluminación y montaje a la medida de tu evento.</p>
+  </div>
+</section>
+
+<section class="eventos" id="eventos">
+  <div class="wrap">
+    <div class="dos">
+      <img src="img/uva_break.webp" alt="Competencia de breaking en el festival UVA Free">
+      <div>
+        <p class="tag">Eventos que atendemos</p>
+        <h2>Del primer contacto al último aplauso</h2>
+        <div class="chips">
+          <span>Corporativos</span><span>Congresos</span><span>Lanzamientos</span><span>Conciertos</span><span>Festivales</span><span>Proyectos a la medida</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloque inv oscuro" id="equipo">
+  <img src="img/tecnico.webp" alt="Técnicos operando consolas durante un evento">
+  <div class="texto">
+    <p class="tag">Nuestro equipo</p>
+    <h2>Un equipo técnico en cada detalle</h2>
+    <p>Instalamos, operamos y desmontamos. Nuestro personal acompaña tu evento de principio a fin para que todo salga como lo imaginaste.</p>
+  </div>
+</section>
+
+<section class="cta oscuro">
+  <img src="img/fiestas.webp" alt="Show en tarima con efectos de chispas">
+  <div class="caja">
+    <div class="wrap">
+      <p class="tag">Temporada 2027</p>
+      <h2>¿Tienes un evento en 2027?</h2>
+      <p>Llevemos tu evento al siguiente nivel. Escríbenos y armamos juntos la propuesta.</p>
+      <a class="btn btn-rojo" href="https://wa.me/573104122253?text=Hola%20Konexi%C3%B3n%20Producciones%2C%20quiero%20cotizar%20un%20evento%20para%202027." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/><path d="M9 9.5c.3 2 2.5 4.3 4.6 4.8l1.2-1.2 2 .8"/></svg>Escríbenos por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="wrap">
+    <div class="dos">
+      <div>
+        <img class="logo" src="img/logo_white.webp" alt="Konexión Producciones">
+      </div>
+      <div>
+        <p class="tag" style="color:#fff">Contacto</p>
+        <h2>Hablemos de tu próximo evento</h2>
+        <div class="personas">
+          <div class="persona"><div class="nombre">Juan Fdo Muñoz · WhatsApp</div><a class="num" href="https://wa.me/573104122253?text=Hola%20Konexi%C3%B3n%20Producciones%2C%20quiero%20cotizar%20un%20evento%20para%202027." target="_blank" rel="noopener">310 412 2253</a></div>
+          <div class="persona"><div class="nombre">Carolina Gómez</div><a class="num" href="tel:+573113632136" target="_blank" rel="noopener">311 363 2136</a></div>
+        </div>
+        <div class="acciones">
+          <a class="btn btn-blanco" href="https://wa.me/573104122253?text=Hola%20Konexi%C3%B3n%20Producciones%2C%20quiero%20cotizar%20un%20evento%20para%202027." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/><path d="M9 9.5c.3 2 2.5 4.3 4.6 4.8l1.2-1.2 2 .8"/></svg>Escribir por WhatsApp</a>
+        </div>
+        <a class="ig" href="https://www.instagram.com/eventoskonexionjmproducciones/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>@eventoskonexionjmproducciones</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>Konexión Producciones · By JM Producciones</span><span>Operamos en toda Colombia · Desde 2002</span></div>
+</footer>
+
+<a class="flotante" href="https://wa.me/573104122253?text=Hola%20Konexi%C3%B3n%20Producciones%2C%20quiero%20cotizar%20un%20evento%20para%202027." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/><path d="M9 9.5c.3 2 2.5 4.3 4.6 4.8l1.2-1.2 2 .8"/></svg></a>
+
+</body>
+</html>
